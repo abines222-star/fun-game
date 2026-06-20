@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- inline SVG symbols for icons -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+      <symbol id="icon-check" viewBox="0 0 24 24">
+        <path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-cross" viewBox="0 0 24 24">
+        <path d="M18 6L6 18M6 6l12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="icon-play" viewBox="0 0 24 24">
+        <path d="M5 3v18l15-9L5 3z" fill="currentColor"/>
+      </symbol>
+      <symbol id="icon-restart" viewBox="0 0 24 24">
+        <path d="M21 10a8 8 0 1 0-3 6l1 1 1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    </svg>
+    <div class="container">
+      <div class="screen active" id="start-screen">
+        <h1>Welcome to the Quiz Game!</h1>
+        <p>Test your knowledge with our fun quiz!</p>
+        <button id="start-btn"><span class="btn-icon" aria-hidden="true"><svg width="16" height="16"><use href="#icon-play"></use></svg></span> Start Quiz</button>
+      </div>
+
+      <div class="screen quiz game-screen" id="quiz-screen">
+        <h2 id="question-text">Question text will appear here</h2>
+        <div class="quiz-info">
+          <p>
+            Question <span id="current-question">1</span> of
+            <span id="total-questions">5</span>
+          </p>
+          <p>Score: <span id="score">0</span> / <span id="max-score">0</span></p>
+        </div>
+      </div>
+      <div id="answers-container" class="answers-container"></div>
+      <div id="progress-bar">
+        <div id="progress" class="progress"></div>
+      </div>
+      <div class="screen result-screen" id="result-screen">
+        <h2>Quiz Completed!</h2>
+        <p>Your final score is: <span id="final-score">0</span></p>
+
+        <div id="result-message" class="result-message">Good job</div>
+      </div>
+      <button id="restart-btn"><span class="btn-icon" aria-hidden="true"><svg width="16" height="16"><use href="#icon-restart"></use></svg></span> Restart Quiz</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
